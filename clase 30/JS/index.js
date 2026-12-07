@@ -1,5 +1,6 @@
 let inputColor = document.getElementById(`color`)
 let titlePreview = document.getElementById(`title`)
+let applyButton = document.getElementById(`apply`)
 
 function changeColor() {
     if (inputColor.value != ``) {
@@ -9,3 +10,8 @@ function changeColor() {
     }
     
 }
+
+applyButton.addEventListener(`click`, (e) => {
+    e.preventDefault()
+    titlePreview.style.color = inputColor.value
+})
