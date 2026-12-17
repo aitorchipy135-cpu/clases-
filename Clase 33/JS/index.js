@@ -10,5 +10,11 @@ alumno.saludar('`Calisto')
 
 let carrito = [
     {nombre: 'Zapatillas', precio: 50, cantidad 2},
-    {nombre: 'Zapatillas', precio: 50, cantidad 2}, º
+    {nombre: 'fregona', precio: 20, cantidad 5}, 
+    {nombre: 'fregona', precio: 80, cantidad 516}
+
 ]
+
+let count = 0
+console.log(carrito [count].nombre)
+document.getElementById(siguente                             
